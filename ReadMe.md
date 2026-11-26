@@ -5,7 +5,7 @@
 如果是第一次来,请依照顺序阅读
   
 相关文件:  
-[管理组要求](/StaffRules.md)  
-[玩家行为规范与处罚条例](/PlayerRules.md)  
-[视频创作者信息,需求和申请](/ContentCreator.md)  
-[TBW常用管理指令](/Commands.md)  
+[管理组要求](/texts/StaffRules.md)  
+[玩家行为规范与处罚条例](/texts/PlayerRules.md)  
+[视频创作者信息,需求和申请](/texts/ContentCreator.md)  
+[TBW常用管理指令](/texts/Commands.md)  
